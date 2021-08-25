@@ -6,4 +6,4 @@
 - adds lighthouses and bridges in the canal zone.
 - add a small base with a helipad and a water launch at each end of the canal
 
-If you have any issues with the mod please open an [Issue](https://github.com/caerfinon/PanoceanCanal/issues) about it. 
+If you have any problems with the mod please open an [Issue](https://github.com/caerfinon/PanoceanCanal/issues) about it. 
